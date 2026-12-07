@@ -6,7 +6,7 @@ import { asset, page } from '../lib/paths';
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const t = text[lang];
-const updated = '2026-11-27';
+const updated = '2026-12-08';
 const mail = `mailto:${studio.email}`;
 ---
 <Layout lang={lang} path="terms/" title={`${t.terms} · ${studio.name}`} description={t.termsIntro}>
@@ -24,7 +24,7 @@ const mail = `mailto:${studio.email}`;
 
         <h2>3. Your account</h2>
         <ul>
-          <li>When you first open a game, it creates a guest account for that phone. If you uninstall the game or lose the phone without signing in, the progress of a guest account cannot be recovered. Sign in (with email or Google) under <b>Settings &gt; Account</b> to keep your progress safe and to play on another phone.</li>
+          <li>When you first open a game, it creates a guest account for that phone. If you uninstall the game or lose the phone without signing in, the progress of a guest account cannot be recovered. Sign in (with your email address, or in the Android app also with Google) under <b>Settings &gt; Account</b> to keep your progress safe and to play on another phone.</li>
           <li>One account is for one person. Keep your sign-in to yourself.</li>
           <li>You can delete your account at any time in the game or by email, as described in each game's privacy policy.</li>
         </ul>
@@ -43,17 +43,18 @@ const mail = `mailto:${studio.email}`;
         <p>Coins, gems, cards, crates, skins and other game items are a personal, limited licence to use them in the game. They have no value in money, cannot be exchanged for money, and cannot be moved to another account. We keep improving our games, so we may change how items work, their balance and their prices. If we change something you paid for in a way that takes away what you bought, you can ask us for a fair solution.</p>
         <p>Some crates contain items chosen at random. Each game shows the chances of its random rewards before you buy them (in Orbit Stackers under "Drop rates" in the shop).</p>
 
-        <h2>6. Purchases</h2>
+        <h2>6. Purchases (Android app)</h2>
+        <p>Purchases for real money exist only in the Android app of a game, on Google Play. Nothing is sold for money in the iPhone app of Orbit Stackers: there is no paid shop and no subscription, and gems and coins are earned only by playing. This section applies to the Android app.</p>
         <ul>
-          <li>Purchases for real money are made through Google Play and are also subject to Google Play's terms. We never see your payment details.</li>
+          <li>Purchases for real money in the Android app are made through Google Play and are also subject to Google Play's terms. We never see your payment details.</li>
           <li>A purchase is added to your account once Google Play has confirmed it. If it does not arrive, open the game while you are online; if Google Play cannot confirm it, Google refunds it.</li>
           <li>Game items are digital content that is delivered at once. Where the law allows, by buying you ask for delivery to start immediately and accept that the right of withdrawal ends once the item is delivered. This does not limit any right the law of your country gives you.</li>
           <li>Refunds are handled by Google Play under its refund policy. You can also write to us.</li>
-          <li>A subscription (such as VIP) renews automatically until you cancel it in Google Play. Cancelling stops the next renewal; the current period runs to its end.</li>
+          <li>A subscription (such as VIP, in the Android app) renews automatically until you cancel it in Google Play. Cancelling stops the next renewal; the current period runs to its end.</li>
         </ul>
 
-        <h2>7. Ads</h2>
-        <p>Our games show an ad only when you choose to watch one for a reward. Ads come from Google and are covered by Google's policies and the privacy policy of the game.</p>
+        <h2>7. Ads (Android app)</h2>
+        <p>Only the Android app of a game shows ads, and only when you choose to watch one for a reward. The iPhone app of Orbit Stackers has no ads. Ads come from Google and are covered by Google's policies and the privacy policy of the game.</p>
 
         <h2>8. The service</h2>
         <p>We try to keep online play running, but it can be interrupted for maintenance or by problems we do not control, and we do not promise that it is always available or free of errors. We may change, add or remove features. If we stop running a game's online service, we will say so in the game at least 30 days before.</p>
@@ -90,7 +91,7 @@ const mail = `mailto:${studio.email}`;
 
         <h2>3. Hesabın</h2>
         <ul>
-          <li>Bir oyunu ilk açtığında o telefon için bir misafir hesap oluşturulur. Giriş yapmadan oyunu siler ya da telefonu kaybedersen misafir hesabın ilerlemesi geri getirilemez. İlerlemeni korumak ve başka bir telefonda oynamak için <b>Ayarlar &gt; Hesap</b> bölümünden (e-posta ya da Google ile) giriş yap.</li>
+          <li>Bir oyunu ilk açtığında o telefon için bir misafir hesap oluşturulur. Giriş yapmadan oyunu siler ya da telefonu kaybedersen misafir hesabın ilerlemesi geri getirilemez. İlerlemeni korumak ve başka bir telefonda oynamak için <b>Ayarlar &gt; Hesap</b> bölümünden (e-posta adresinle; Android uygulamasında Google ile de) giriş yap.</li>
           <li>Bir hesap bir kişi içindir. Giriş bilgilerini kimseyle paylaşma.</li>
           <li>Hesabını istediğin zaman oyunun içinden ya da e-postayla silebilirsin; nasıl yapılacağı her oyunun gizlilik politikasında yazar.</li>
         </ul>
@@ -109,17 +110,18 @@ const mail = `mailto:${studio.email}`;
         <p>Altınlar, elmaslar, kartlar, sandıklar, görünümler ve diğer oyun öğeleri, bunları oyun içinde kullanman için sana verilen kişisel ve sınırlı bir lisanstır. Parasal değerleri yoktur, paraya çevrilemez ve başka bir hesaba aktarılamazlar. Oyunlarımızı sürekli geliştirdiğimiz için öğelerin işleyişini, dengesini ve fiyatlarını değiştirebiliriz. Parasını ödediğin bir şeyi, satın aldığını elinden alacak şekilde değiştirirsek bizden adil bir çözüm isteyebilirsin.</p>
         <p>Bazı sandıklar rastgele seçilen öğeler içerir. Her oyun, rastgele ödüllerin çıkma olasılıklarını satın almadan önce gösterir (Orbit Stackers'ta mağazadaki "Düşme oranları" bölümünde).</p>
 
-        <h2>6. Satın almalar</h2>
+        <h2>6. Satın almalar (Android uygulaması)</h2>
+        <p>Gerçek parayla satın alma yalnızca bir oyunun Google Play'deki Android uygulamasında vardır. Orbit Stackers'ın iPhone uygulamasında parayla hiçbir şey satılmaz: ücretli mağaza ve abonelik yoktur, elmas ve altın yalnızca oynayarak kazanılır. Bu bölüm Android uygulaması için geçerlidir.</p>
         <ul>
-          <li>Gerçek parayla yapılan satın almalar Google Play üzerinden yapılır ve Google Play'in koşullarına da tabidir. Ödeme bilgilerini hiçbir zaman görmeyiz.</li>
+          <li>Android uygulamasında gerçek parayla yapılan satın almalar Google Play üzerinden yapılır ve Google Play'in koşullarına da tabidir. Ödeme bilgilerini hiçbir zaman görmeyiz.</li>
           <li>Bir satın alma, Google Play onayladıktan sonra hesabına eklenir. Gelmezse oyunu internete bağlıyken aç; Google Play onaylayamazsa Google ücreti iade eder.</li>
           <li>Oyun öğeleri anında teslim edilen dijital içeriktir. Mevzuatın izin verdiği ölçüde, satın alarak teslimatın hemen başlamasını istemiş ve öğe teslim edildiğinde cayma hakkının sona erdiğini kabul etmiş olursun. Bu, yaşadığın ülkenin yasalarının sana tanıdığı hiçbir hakkı sınırlamaz.</li>
           <li>İadeler Google Play tarafından, onun iade politikasına göre yapılır. Bize de yazabilirsin.</li>
-          <li>Bir abonelik (VIP gibi) Google Play'den iptal edene kadar otomatik olarak yenilenir. İptal etmek bir sonraki yenilemeyi durdurur; içinde bulunduğun dönem sonuna kadar sürer.</li>
+          <li>Bir abonelik (Android uygulamasındaki VIP gibi) Google Play'den iptal edene kadar otomatik olarak yenilenir. İptal etmek bir sonraki yenilemeyi durdurur; içinde bulunduğun dönem sonuna kadar sürer.</li>
         </ul>
 
-        <h2>7. Reklamlar</h2>
-        <p>Oyunlarımız yalnızca bir ödül için izlemeyi seçtiğinde reklam gösterir. Reklamlar Google'dan gelir; Google'ın politikalarına ve oyunun gizlilik politikasına tabidir.</p>
+        <h2>7. Reklamlar (Android uygulaması)</h2>
+        <p>Yalnızca bir oyunun Android uygulaması reklam gösterir; o da yalnızca bir ödül için izlemeyi seçtiğinde. Orbit Stackers'ın iPhone uygulamasında reklam yoktur. Reklamlar Google'dan gelir; Google'ın politikalarına ve oyunun gizlilik politikasına tabidir.</p>
 
         <h2>8. Hizmet</h2>
         <p>Çevrimiçi oyunu çalışır tutmaya çalışırız; ancak bakım ya da elimizde olmayan sorunlar yüzünden kesilebilir ve her zaman erişilebilir ya da hatasız olacağına söz vermeyiz. Özellikleri değiştirebilir, ekleyebilir ya da kaldırabiliriz. Bir oyunun çevrimiçi hizmetini sonlandırırsak bunu oyunda en az 30 gün önceden duyururuz.</p>
