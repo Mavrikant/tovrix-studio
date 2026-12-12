@@ -68,7 +68,6 @@ export const games: Game[] = [
     screenshots: (lang) => ['01-home', '02-battle', '03-cards', '04-league', '05-result'].map((s) => `assets/orbit-stackers/${lang}/${s}.jpg`),
     privacy: 'orbit-stackers/privacy/',
     play: 'https://play.google.com/store/apps/details?id=com.tovrixstudio.orbitstackers',
-    testing: 'https://play.google.com/apps/testing/com.tovrixstudio.orbitstackers',
     appStore: 'soon',
     text: {
       en: {
@@ -76,10 +75,10 @@ export const games: Game[] = [
         lead: 'Build the tallest tower in the galaxy, before your rival does.',
         body: 'Orbit Stackers is a real-time physics race. Station modules drop from above: steer them, spin them and stack them on your launch deck. Every piece obeys gravity, so one careless drop can send half your tower tumbling into space. Reach the Orbit Line and keep your tower above it until your uplink is fully charged: victory is yours.',
         features: [
-          ['Race head to head', ['Fast 1v1 ranked races of about a minute', 'Both pilots receive the same modules: skill decides', "Watch your rival's tower live while you build"]],
-          ['Play your cards', ['13 power cards to collect and upgrade', 'Raise a Deflector at the right moment to block an attack', 'Build a 4-card deck that fits your style']],
-          ['Climb the leagues', ['Win trophies and rise through 10 leagues, from Launch Pad to Deep Space', 'Win crates in ranked races and unlock them as you fly', 'Chase the top of the leaderboard']],
-          ['Easy to pick up', ['Drag to steer, tap to rotate, swipe down to drop', 'Practice mode and offline play against AI pilots', 'In English, Turkish, German, Spanish, French and Portuguese']],
+          ['Race head to head', ['Fast 1v1 ranked races of about a minute', 'Both pilots receive the same modules: skill decides', "Watch your rival's tower live while you build", 'Seven mission sites with their own physics, from bouncy modules on the Moon to modules that fuse in the Black Hole', 'Quick chat: six friendly reactions, like "Good luck!" or "Well played!"']],
+          ['Play your cards', ['16 power cards to collect and upgrade', 'Brace your own tower or hit your rival with wind, gel and quakes', 'Raise a Deflector at the right moment to block an attack', 'Build a 4-card deck that fits your style']],
+          ['Climb the leagues', ['Win trophies and rise through 10 leagues, from Launch Pad to Deep Space', 'Weekly Cup, the Daily Challenge and the Orbit Pass', 'Daily missions and achievements', 'Join a crew and race your friends in friendly matches (online)', 'Win crates in ranked races and unlock them as you fly']],
+          ['Easy to pick up', ['Drag to steer, tap to rotate, swipe down to drop', 'Solo Climb: beat your best height and chase the ghost of your record flight', 'Practice mode and offline play against AI pilots', 'Colour-blind mode: a shape mark on every module', 'In 12 languages: English, Turkish, German, Spanish, French, Italian, Portuguese, Polish, Indonesian, Russian, Japanese and Korean']],
         ],
       },
       tr: {
@@ -87,10 +86,10 @@ export const games: Game[] = [
         lead: 'Galaksinin en yüksek kulesini inşa et, rakibinden önce.',
         body: "Orbit Stackers gerçek zamanlı bir fizik yarışı. İstasyon modülleri yukarıdan düşer: onları yönlendir, döndür ve fırlatma platformuna diz. Her parça yerçekimine uyar; tek bir dikkatsiz bırakış kulenin yarısını uzaya savurabilir. Yörünge Çizgisine ulaş ve uplink'in dolana kadar kuleni çizginin üstünde tut: zafer senin.",
         features: [
-          ['Kafa kafaya yarış', ["Yaklaşık bir dakika süren hızlı 1'e 1 dereceli yarışlar", 'İki pilot da aynı modülleri alır: sonucu beceri belirler', 'Kendi kuleni kurarken rakibinin kulesini canlı izle']],
-          ['Kartlarını oyna', ['Toplayıp geliştirebileceğin 13 güç kartı', "Bir saldırıyı engellemek için Saptırıcı'yı tam zamanında aç", 'Tarzına uyan 4 kartlık donanımını kur']],
-          ['Liglerde yüksel', ["Kupa kazan ve Fırlatma Rampası'ndan Derin Uzay'a kadar 10 ligde yüksel", 'Dereceli yarışlarda sandık kazan, uçtukça aç', 'Sıralamanın zirvesini hedefle']],
-          ['Kolay başla', ['Yönlendirmek için sürükle, döndürmek için dokun, bırakmak için aşağı kaydır', 'Antrenman modu ve yapay zekâ pilotlara karşı çevrimdışı oyun', 'Türkçe, İngilizce, Almanca, İspanyolca, Fransızca ve Portekizce']],
+          ['Kafa kafaya yarış', ["Yaklaşık bir dakika süren hızlı 1'e 1 dereceli yarışlar", 'İki pilot da aynı modülleri alır: sonucu beceri belirler', 'Kendi kuleni kurarken rakibinin kulesini canlı izle', "Kendine özgü fiziğiyle yedi görev bölgesi: Ay'da zıplayan modüllerden Kara Delik'te birbirine kaynayan modüllere", 'Hızlı sohbet: "Bol şans!" ya da "İyi oyundu!" gibi altı hazır tepki']],
+          ['Kartlarını oyna', ['Toplayıp geliştirebileceğin 16 güç kartı', 'Kendi kuleni sağlamlaştır ya da rakibini rüzgâr, jel ve sarsıntıyla vur', "Bir saldırıyı engellemek için Saptırıcı'yı tam zamanında aç", 'Tarzına uyan 4 kartlık donanımını kur']],
+          ['Liglerde yüksel', ["Kupa kazan ve Fırlatma Rampası'ndan Derin Uzay'a kadar 10 ligde yüksel", 'Haftalık Kupa, Günün Meydan Okuması ve Yörünge Kartı', 'Günlük görevler ve başarımlar', 'Bir ekibe katıl, arkadaşlarınla dostluk maçlarında yarış (çevrimiçi)', 'Dereceli yarışlarda sandık kazan, uçtukça aç']],
+          ['Kolay başla', ['Yönlendirmek için sürükle, döndürmek için dokun, bırakmak için aşağı kaydır', 'Solo Tırmanış: en iyi yüksekliğini geç ve rekor uçuşunun hayaletini kovala', 'Antrenman modu ve yapay zekâ pilotlara karşı çevrimdışı oyun', 'Renk körü modu: her modülde bir şekil işareti', '12 dilde: Türkçe, İngilizce, Almanca, İspanyolca, Fransızca, İtalyanca, Portekizce, Lehçe, Endonezce, Rusça, Japonca ve Korece']],
         ],
       },
     },
