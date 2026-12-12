@@ -110,7 +110,7 @@ export const text = {
     about: 'About the studio',
     values: [
       ['Skill decides', 'Both players get the same pieces, so the better pilot wins. Every AI rival carries an AI tag.'],
-      ['Your time matters', 'Short matches that fit a coffee break. In the Android app an ad plays only when you choose to watch one, never in a match; the iPhone app has no ads.'],
+      ['Your time matters', 'Short matches that fit a coffee break. An ad plays only when you choose to watch one for a reward, never in a match.'],
       ['Plain privacy', 'Each game says in plain words what it collects, why, and how to delete it.'],
       ['Built with care', 'A small team that ships often, tests every change and reads every message.'],
     ] as [string, string][],
@@ -181,7 +181,7 @@ export const text = {
     about: 'Stüdyo hakkında',
     values: [
       ['Beceri kazanır', 'İki oyuncu da aynı parçaları alır; iyi pilot kazanır. Her yapay zekâ rakibin AI etiketi vardır.'],
-      ['Zamanına saygı', 'Bir kahve molasına sığan kısa maçlar. Android uygulamasında reklam yalnızca izlemeyi seçtiğinde oynar, maç sırasında asla; iPhone uygulamasında reklam yok.'],
+      ['Zamanına saygı', 'Bir kahve molasına sığan kısa maçlar. Reklam yalnızca bir ödül için izlemeyi seçtiğinde oynar, maç sırasında asla.'],
       ['Açık gizlilik', 'Her oyun neyi, neden topladığını ve nasıl silineceğini açık bir dille yazar.'],
       ['Özenle kurulur', 'Sık güncelleyen, her değişikliği test eden ve her mesajı okuyan küçük bir ekip.'],
     ] as [string, string][],

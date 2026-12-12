@@ -6,7 +6,7 @@ import { asset, page } from '../lib/paths';
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const t = text[lang];
-const updated = '2026-12-08';
+const updated = '2026-12-12';
 const mail = `mailto:${studio.email}`;
 ---
 <Layout lang={lang} path="terms/" title={`${t.terms} · ${studio.name}`} description={t.termsIntro}>
@@ -24,7 +24,7 @@ const mail = `mailto:${studio.email}`;
 
         <h2>3. Your account</h2>
         <ul>
-          <li>When you first open a game, it creates a guest account for that phone. If you uninstall the game or lose the phone without signing in, the progress of a guest account cannot be recovered. Sign in (with your email address, or in the Android app also with Google) under <b>Settings &gt; Account</b> to keep your progress safe and to play on another phone.</li>
+          <li>When you first open a game, it creates a guest account for that phone. If you uninstall the game or lose the phone without signing in, the progress of a guest account cannot be recovered. Sign in (with your email address; on iPhone and iPad also with Apple, in the Android app also with Google) under <b>Settings &gt; Account</b> to keep your progress safe and to play on another phone.</li>
           <li>One account is for one person. Keep your sign-in to yourself.</li>
           <li>You can delete your account at any time in the game or by email, as described in each game's privacy policy.</li>
         </ul>
@@ -53,8 +53,8 @@ const mail = `mailto:${studio.email}`;
           <li>A subscription (such as VIP, in the Android app) renews automatically until you cancel it in Google Play. Cancelling stops the next renewal; the current period runs to its end.</li>
         </ul>
 
-        <h2>7. Ads (Android app)</h2>
-        <p>Only the Android app of a game shows ads, and only when you choose to watch one for a reward. The iPhone app of Orbit Stackers has no ads. Ads come from Google and are covered by Google's policies and the privacy policy of the game.</p>
+        <h2>7. Ads</h2>
+        <p>A game shows an ad only when you choose to watch one for a reward, in its Android app and in the iPhone app of Orbit Stackers; never a banner, never an ad you did not ask for, never during a match. Ads come from Google and are covered by Google's policies and the privacy policy of the game.</p>
 
         <h2>8. The service</h2>
         <p>We try to keep online play running, but it can be interrupted for maintenance or by problems we do not control, and we do not promise that it is always available or free of errors. We may change, add or remove features. If we stop running a game's online service, we will say so in the game at least 30 days before.</p>
@@ -91,7 +91,7 @@ const mail = `mailto:${studio.email}`;
 
         <h2>3. Hesabın</h2>
         <ul>
-          <li>Bir oyunu ilk açtığında o telefon için bir misafir hesap oluşturulur. Giriş yapmadan oyunu siler ya da telefonu kaybedersen misafir hesabın ilerlemesi geri getirilemez. İlerlemeni korumak ve başka bir telefonda oynamak için <b>Ayarlar &gt; Hesap</b> bölümünden (e-posta adresinle; Android uygulamasında Google ile de) giriş yap.</li>
+          <li>Bir oyunu ilk açtığında o telefon için bir misafir hesap oluşturulur. Giriş yapmadan oyunu siler ya da telefonu kaybedersen misafir hesabın ilerlemesi geri getirilemez. İlerlemeni korumak ve başka bir telefonda oynamak için <b>Ayarlar &gt; Hesap</b> bölümünden (e-posta adresinle; iPhone ve iPad'de Apple ile, Android uygulamasında Google ile de) giriş yap.</li>
           <li>Bir hesap bir kişi içindir. Giriş bilgilerini kimseyle paylaşma.</li>
           <li>Hesabını istediğin zaman oyunun içinden ya da e-postayla silebilirsin; nasıl yapılacağı her oyunun gizlilik politikasında yazar.</li>
         </ul>
@@ -120,8 +120,8 @@ const mail = `mailto:${studio.email}`;
           <li>Bir abonelik (Android uygulamasındaki VIP gibi) Google Play'den iptal edene kadar otomatik olarak yenilenir. İptal etmek bir sonraki yenilemeyi durdurur; içinde bulunduğun dönem sonuna kadar sürer.</li>
         </ul>
 
-        <h2>7. Reklamlar (Android uygulaması)</h2>
-        <p>Yalnızca bir oyunun Android uygulaması reklam gösterir; o da yalnızca bir ödül için izlemeyi seçtiğinde. Orbit Stackers'ın iPhone uygulamasında reklam yoktur. Reklamlar Google'dan gelir; Google'ın politikalarına ve oyunun gizlilik politikasına tabidir.</p>
+        <h2>7. Reklamlar</h2>
+        <p>Bir oyun, Android uygulamasında ve Orbit Stackers'ın iPhone uygulamasında, yalnızca bir ödül için izlemeyi seçtiğinde reklam gösterir; banner yok, istemediğin reklam yok, maç sırasında asla. Reklamlar Google'dan gelir; Google'ın politikalarına ve oyunun gizlilik politikasına tabidir.</p>
 
         <h2>8. Hizmet</h2>
         <p>Çevrimiçi oyunu çalışır tutmaya çalışırız; ancak bakım ya da elimizde olmayan sorunlar yüzünden kesilebilir ve her zaman erişilebilir ya da hatasız olacağına söz vermeyiz. Özellikleri değiştirebilir, ekleyebilir ya da kaldırabiliriz. Bir oyunun çevrimiçi hizmetini sonlandırırsak bunu oyunda en az 30 gün önceden duyururuz.</p>
